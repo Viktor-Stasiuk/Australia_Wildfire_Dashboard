@@ -1,0 +1,2 @@
+# Australia_Wildfire_Dashboard
+An interactive environmental analytics web application built with **Python**, **Pandas**, **Plotly Express**, and **Dash** to explore historical wildfire patterns across Australia's seven regions using satellite-derived fire observations.  Users can interactively filter by **Australian Region** and **Year** to inspect seasonal fire severity and vegetation fire activity side-by-side in real time.
